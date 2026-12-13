@@ -83,18 +83,6 @@ export default function Hero() {
           
           <div className="text-xl md:text-3xl font-bold text-sky-400 mb-6">
             <Typewriter
-<<<<<<< HEAD
-              options={{
-                strings: [
-                  'Executive IT',
-                  'ERP Solution Specialist',
-                  'Hardware Engineer',
-                  'Professional Graphic Designer'
-                ],
-                autoStart: true,
-                loop: true,
-                delay: 75,
-=======
               options={TYPEWRITER_OPTIONS}
               onInit={(typewriter) => {
                 DESIGNATIONS.forEach((role, idx) => {
@@ -105,16 +93,11 @@ export default function Hero() {
                     .deleteAll();
                 });
                 typewriter.start();
->>>>>>> cd87e32 (Update)
               }}
             />
           </div>
 
-<<<<<<< HEAD
-          <p className="max-w-xl text-slate-400 text-lg md:text-xl mb-10 leading-relaxed">
-=======
           <p className="max-w-xl text-slate-100 text-lg md:text-xl mb-10 leading-relaxed">
->>>>>>> cd87e32 (Update)
             I am currently working as a Executive at SIM GROUP. I specialize in enterprise solutions, IT infrastructure management, and modern graphic design.
           </p>
 
