@@ -7,6 +7,7 @@ import heroItExecutive from '../assets/images/hero_it_executive_user_17971537252
 import heroErpSpecialist from '../assets/images/hero_erp_specialist_user_1797153726232.jpg';
 import heroHardwareEngineer from '../assets/images/hero_hardware_engineer_user_1797153727575.jpg';
 import heroGraphicDesigner from '../assets/images/hero_graphic_designer_user_1797153727043.jpg';
+import heroMISSystemAutomation from '../assets/images/heroMIS&SystemAutomation.jpg';
 
 const DESIGNATIONS = [
   {
@@ -28,6 +29,11 @@ const DESIGNATIONS = [
     title: 'Professional Graphic Designer',
     image: heroGraphicDesigner,
     alt: 'Graphic design studio workstation and vector branding display',
+  },
+  {
+    title: 'MIS & System Automation Specialist',
+    image: heroMISSystemAutomation,
+    alt: 'MIS and system automation workspace',
   },
 ];
 
@@ -83,18 +89,6 @@ export default function Hero() {
           
           <div className="text-xl md:text-3xl font-bold text-sky-400 mb-6">
             <Typewriter
-<<<<<<< HEAD
-              options={{
-                strings: [
-                  'Executive IT',
-                  'ERP Solution Specialist',
-                  'Hardware Engineer',
-                  'Professional Graphic Designer'
-                ],
-                autoStart: true,
-                loop: true,
-                delay: 75,
-=======
               options={TYPEWRITER_OPTIONS}
               onInit={(typewriter) => {
                 DESIGNATIONS.forEach((role, idx) => {
@@ -105,17 +99,12 @@ export default function Hero() {
                     .deleteAll();
                 });
                 typewriter.start();
->>>>>>> cd87e32 (Update)
               }}
             />
           </div>
 
-<<<<<<< HEAD
-          <p className="max-w-xl text-slate-400 text-lg md:text-xl mb-10 leading-relaxed">
-=======
           <p className="max-w-xl text-slate-100 text-lg md:text-xl mb-10 leading-relaxed">
->>>>>>> cd87e32 (Update)
-            I am currently working as a Executive at SIM GROUP. I specialize in enterprise solutions, IT infrastructure management, and modern graphic design.
+            I am currently working as an Executive (IT & ERP) at SIM GROUP. I specialize in factory IT infrastructure, ERP & database support, CCTV/access control, and MIS & data reporting—alongside system automation, AI-assisted web & ERP solutions, and web & graphic design.
           </p>
 
           <div className="flex flex-wrap gap-4">
